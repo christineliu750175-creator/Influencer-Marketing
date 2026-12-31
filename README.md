@@ -20,3 +20,10 @@ The effect of influencer type (human vs. AI-generated influencer) on consumer pu
 
 H6. LLM vs. Human Consumer Responses
 LLM-generated synthetic consumer responses systematically overestimate the positive effect of influencer credibility on purchase intention compared with real human survey data.
+
+## Research Progress and Updates
+
+For detailed information on our research development, methodological
+revisions, and research progress, please refer to the following document:
+
+[Research Log](documentation/research_log.md)
